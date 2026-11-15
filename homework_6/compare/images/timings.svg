@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 700" version="1.0" fill-rule="evenodd" role="img" aria-labelledby="title desc">
-	<title id="title">Медианное время рекурсивных mergesort и quicksort</title><desc id="desc">Данные фактического запуска на шести типах массивов длины 20000, пять повторов. Время в миллисекундах.</desc><title>...</title>
-	<desc>...</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 700" version="1.0" fill-rule="evenodd" role="img" aria-labelledby="title">
+	<title id="title">Медианное время рекурсивных mergesort и quicksort</title>
 	<clipPath id="clip">
 		<rect x="0" y="0" width="1000" height="700" />
 	</clipPath>
@@ -8,7 +7,7 @@
 		<g transform="">
 			<rect x="0" y="0" width="1000" height="700" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;" />
 			<text x="40" y="646" style="font-family: ArialBold; font-size: 30px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,1292) scale(1,-1)" font-weight="700">Рекурсивные сортировки: замер времени</text>
-			<text x="40" y="607" style="font-family: Arial; font-size: 20px;fill: rgb(32%,38%,47%); stroke:none;" transform="translate(0,1214) scale(1,-1)">20 000 элементов · 5 повторов · медиана · Python 3.14.0</text>
+			<text x="40" y="607" style="font-family: Arial; font-size: 20px;fill: rgb(32%,38%,47%); stroke:none;" transform="translate(0,1214) scale(1,-1)">20 000 элементов · 5 повторов · медиана</text>
 			<rect x="325" y="568" width="22" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,30%,84%); fill-rule: evenodd;" />
 			<text x="357" y="569" style="font-family: Arial; font-size: 19px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,1138) scale(1,-1)">Mergesort</text>
 			<rect x="555" y="568" width="22" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(6%,39%,30%); fill-rule: evenodd;" />
@@ -128,7 +127,6 @@
 				</g>
 			</g>
 			<text x="547.4853515625" y="60" style="font-family: Arial; font-size: 20px;fill: rgb(32%,38%,47%); stroke:none;" transform="translate(0,120) scale(1,-1)">Время, мс</text>
-			<text x="40" y="24" style="font-family: Arial; font-size: 15px;fill: rgb(32%,38%,47%); stroke:none;" transform="translate(0,48) scale(1,-1)">Фактический запуск 14.11.2026; исходные измерения: benchmark_results.csv.</text>
 		</g>
 	</g>
 </svg>
