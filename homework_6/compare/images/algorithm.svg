@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1660" viewBox="0 0 1000 1660" role="img" aria-labelledby="title desc">
+<title id="title">Compare: рекурсивные сортировки</title>
+<desc id="desc">Дерево деления mergesort и семь слияний в порядке выполнения. Для quicksort показаны пять разбиений на группы меньше, равные и больше опорного.</desc>
+<rect width="1000" height="1660" fill="white"/>
+<text x="40" y="57" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#172b4d" text-anchor="start" xml:space="preserve">Compare: рекурсивные сортировки</text>
+<text x="40" y="91" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#52627a" text-anchor="start" xml:space="preserve">Вход: [7, 2, 6, 2, 5, 1, 4, 9]. Диапазоны [left, right).</text>
+<rect x="40" y="117" width="920" height="713" rx="12" fill="#f7f9fc"/>
+<text x="62" y="153" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#172b4d" text-anchor="start" xml:space="preserve">1. Mergesort: деление и слияния</text>
+<line x1="502.5" y1="215" x2="272.5" y2="280" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="502.5" y1="215" x2="732.5" y2="280" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="272.5" y1="280" x2="157.5" y2="345" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="272.5" y1="280" x2="387.5" y2="345" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="732.5" y1="280" x2="617.5" y2="345" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="732.5" y1="280" x2="847.5" y2="345" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="157.5" y1="345" x2="100" y2="410" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="157.5" y1="345" x2="215" y2="410" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="387.5" y1="345" x2="330" y2="410" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="387.5" y1="345" x2="445" y2="410" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="617.5" y1="345" x2="560" y2="410" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="617.5" y1="345" x2="675" y2="410" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="847.5" y1="345" x2="790" y2="410" stroke="#cbd5e1" stroke-width="2"/>
+<line x1="847.5" y1="345" x2="905" y2="410" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="247.5" y="195" width="510" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="502.5" y="222" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">[7, 2, 6, 2, 5, 1, 4, 9]</text>
+<rect x="147.5" y="260" width="250" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="272.5" y="287" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">[7, 2, 6, 2]</text>
+<rect x="607.5" y="260" width="250" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="732.5" y="287" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">[5, 1, 4, 9]</text>
+<rect x="75.0" y="325" width="165" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="157.5" y="352" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">[7, 2]</text>
+<rect x="305.0" y="325" width="165" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="387.5" y="352" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">[6, 2]</text>
+<rect x="535.0" y="325" width="165" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="617.5" y="352" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">[5, 1]</text>
+<rect x="765.0" y="325" width="165" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="847.5" y="352" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">[4, 9]</text>
+<rect x="69.0" y="390" width="62" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="100" y="417" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="184.0" y="390" width="62" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="215" y="417" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="299.0" y="390" width="62" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="330" y="417" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="414.0" y="390" width="62" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="445" y="417" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="529.0" y="390" width="62" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="560" y="417" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="644.0" y="390" width="62" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="675" y="417" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="759.0" y="390" width="62" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="790" y="417" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="874.0" y="390" width="62" height="40" rx="7" fill="#edf4ff" stroke="#1d4ed8" stroke-width="1.3"/>
+<text x="905" y="417" font-family="Menlo, Consolas, monospace" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">9</text>
+<text x="62" y="456" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#172b4d" text-anchor="start" xml:space="preserve">Слияния в порядке выполнения рекурсивной функции:</text>
+<rect x="60" y="473" width="880" height="36" rx="0" fill="#f7f9fc" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="90" y="498" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#52627a" text-anchor="middle" xml:space="preserve">Шаг</text>
+<text x="185" y="498" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#52627a" text-anchor="middle" xml:space="preserve">Диапазон</text>
+<text x="590" y="498" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#52627a" text-anchor="middle" xml:space="preserve">Отсортированные части → результат</text>
+<rect x="60" y="509" width="880" height="42" rx="0" fill="white" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="90" y="537" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172b4d" text-anchor="middle" xml:space="preserve">1</text>
+<text x="185" y="537" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#52627a" text-anchor="middle" xml:space="preserve">[0, 2)</text>
+<text x="590" y="537" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="400" fill="#172b4d" text-anchor="middle" xml:space="preserve">[7] + [2] → [2, 7]</text>
+<rect x="60" y="551" width="880" height="42" rx="0" fill="#f7f9fc" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="90" y="579" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172b4d" text-anchor="middle" xml:space="preserve">2</text>
+<text x="185" y="579" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#52627a" text-anchor="middle" xml:space="preserve">[2, 4)</text>
+<text x="590" y="579" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="400" fill="#172b4d" text-anchor="middle" xml:space="preserve">[6] + [2] → [2, 6]</text>
+<rect x="60" y="593" width="880" height="42" rx="0" fill="white" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="90" y="621" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172b4d" text-anchor="middle" xml:space="preserve">3</text>
+<text x="185" y="621" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#52627a" text-anchor="middle" xml:space="preserve">[0, 4)</text>
+<text x="590" y="621" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="400" fill="#172b4d" text-anchor="middle" xml:space="preserve">[2, 7] + [2, 6] → [2, 2, 6, 7]</text>
+<rect x="60" y="635" width="880" height="42" rx="0" fill="#f7f9fc" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="90" y="663" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172b4d" text-anchor="middle" xml:space="preserve">4</text>
+<text x="185" y="663" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#52627a" text-anchor="middle" xml:space="preserve">[4, 6)</text>
+<text x="590" y="663" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="400" fill="#172b4d" text-anchor="middle" xml:space="preserve">[5] + [1] → [1, 5]</text>
+<rect x="60" y="677" width="880" height="42" rx="0" fill="white" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="90" y="705" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172b4d" text-anchor="middle" xml:space="preserve">5</text>
+<text x="185" y="705" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#52627a" text-anchor="middle" xml:space="preserve">[6, 8)</text>
+<text x="590" y="705" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="400" fill="#172b4d" text-anchor="middle" xml:space="preserve">[4] + [9] → [4, 9]</text>
+<rect x="60" y="719" width="880" height="42" rx="0" fill="#f7f9fc" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="90" y="747" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172b4d" text-anchor="middle" xml:space="preserve">6</text>
+<text x="185" y="747" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#52627a" text-anchor="middle" xml:space="preserve">[4, 8)</text>
+<text x="590" y="747" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="400" fill="#172b4d" text-anchor="middle" xml:space="preserve">[1, 5] + [4, 9] → [1, 4, 5, 9]</text>
+<rect x="60" y="761" width="880" height="42" rx="0" fill="white" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="90" y="789" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172b4d" text-anchor="middle" xml:space="preserve">7</text>
+<text x="185" y="789" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="400" fill="#52627a" text-anchor="middle" xml:space="preserve">[0, 8)</text>
+<text x="590" y="789" font-family="Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#11654f" text-anchor="middle" xml:space="preserve">[2, 2, 6, 7] + [1, 4, 5, 9] → [1, 2, 2, 4, 5, 6, 7, 9]</text>
+<rect x="40" y="855" width="920" height="680" rx="12" fill="#f7f9fc"/>
+<text x="62" y="892" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#172b4d" text-anchor="start" xml:space="preserve">2. Quicksort: разбиения в порядке выполнения</text>
+<text x="62" y="923" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#52627a" text-anchor="start" xml:space="preserve">Синий &lt; опорного; зелёный =; оранжевый &gt;; серый вне диапазона.</text>
+<rect x="60" y="945" width="880" height="94" rx="8" fill="white" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="78" y="972" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#172b4d" text-anchor="start" xml:space="preserve">1. [0, 8), опорное 5, равная группа [4, 5)</text>
+<rect x="100" y="988" width="80" height="38" rx="6" fill="#edf4ff"/>
+<text x="140.0" y="1014.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="200" y="988" width="80" height="38" rx="6" fill="#edf4ff"/>
+<text x="240.0" y="1014.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="300" y="988" width="80" height="38" rx="6" fill="#edf4ff"/>
+<text x="340.0" y="1014.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="400" y="988" width="80" height="38" rx="6" fill="#edf4ff"/>
+<text x="440.0" y="1014.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="500" y="988" width="80" height="38" rx="6" fill="#e7f5ef"/>
+<text x="540.0" y="1014.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#11654f" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="600" y="988" width="80" height="38" rx="6" fill="#fff0cf"/>
+<text x="640.0" y="1014.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#914700" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="700" y="988" width="80" height="38" rx="6" fill="#fff0cf"/>
+<text x="740.0" y="1014.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#914700" text-anchor="middle" xml:space="preserve">9</text>
+<rect x="800" y="988" width="80" height="38" rx="6" fill="#fff0cf"/>
+<text x="840.0" y="1014.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#914700" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="60" y="1050" width="880" height="94" rx="8" fill="white" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="78" y="1077" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#172b4d" text-anchor="start" xml:space="preserve">2. [5, 8), опорное 9, равная группа [7, 8)</text>
+<rect x="100" y="1093" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="140.0" y="1119.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="200" y="1093" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="240.0" y="1119.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="300" y="1093" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="340.0" y="1119.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="400" y="1093" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="440.0" y="1119.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="500" y="1093" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="540.0" y="1119.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="600" y="1093" width="80" height="38" rx="6" fill="#edf4ff"/>
+<text x="640.0" y="1119.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="700" y="1093" width="80" height="38" rx="6" fill="#edf4ff"/>
+<text x="740.0" y="1119.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="800" y="1093" width="80" height="38" rx="6" fill="#e7f5ef"/>
+<text x="840.0" y="1119.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#11654f" text-anchor="middle" xml:space="preserve">9</text>
+<rect x="60" y="1155" width="880" height="94" rx="8" fill="white" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="78" y="1182" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#172b4d" text-anchor="start" xml:space="preserve">3. [5, 7), опорное 7, равная группа [6, 7)</text>
+<rect x="100" y="1198" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="140.0" y="1224.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="200" y="1198" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="240.0" y="1224.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="300" y="1198" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="340.0" y="1224.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="400" y="1198" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="440.0" y="1224.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="500" y="1198" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="540.0" y="1224.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="600" y="1198" width="80" height="38" rx="6" fill="#edf4ff"/>
+<text x="640.0" y="1224.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1d4ed8" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="700" y="1198" width="80" height="38" rx="6" fill="#e7f5ef"/>
+<text x="740.0" y="1224.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#11654f" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="800" y="1198" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="840.0" y="1224.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">9</text>
+<rect x="60" y="1260" width="880" height="94" rx="8" fill="white" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="78" y="1287" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#172b4d" text-anchor="start" xml:space="preserve">4. [0, 4), опорное 1, равная группа [0, 1)</text>
+<rect x="100" y="1303" width="80" height="38" rx="6" fill="#e7f5ef"/>
+<text x="140.0" y="1329.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#11654f" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="200" y="1303" width="80" height="38" rx="6" fill="#fff0cf"/>
+<text x="240.0" y="1329.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#914700" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="300" y="1303" width="80" height="38" rx="6" fill="#fff0cf"/>
+<text x="340.0" y="1329.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#914700" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="400" y="1303" width="80" height="38" rx="6" fill="#fff0cf"/>
+<text x="440.0" y="1329.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#914700" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="500" y="1303" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="540.0" y="1329.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="600" y="1303" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="640.0" y="1329.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="700" y="1303" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="740.0" y="1329.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="800" y="1303" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="840.0" y="1329.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">9</text>
+<rect x="60" y="1365" width="880" height="94" rx="8" fill="white" stroke="#cbd5e1" stroke-width="1.3"/>
+<text x="78" y="1392" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#172b4d" text-anchor="start" xml:space="preserve">5. [1, 4), опорное 2, равная группа [1, 3)</text>
+<rect x="100" y="1408" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="140.0" y="1434.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">1</text>
+<rect x="200" y="1408" width="80" height="38" rx="6" fill="#e7f5ef"/>
+<text x="240.0" y="1434.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#11654f" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="300" y="1408" width="80" height="38" rx="6" fill="#e7f5ef"/>
+<text x="340.0" y="1434.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#11654f" text-anchor="middle" xml:space="preserve">2</text>
+<rect x="400" y="1408" width="80" height="38" rx="6" fill="#fff0cf"/>
+<text x="440.0" y="1434.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#914700" text-anchor="middle" xml:space="preserve">4</text>
+<rect x="500" y="1408" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="540.0" y="1434.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">5</text>
+<rect x="600" y="1408" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="640.0" y="1434.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">6</text>
+<rect x="700" y="1408" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="740.0" y="1434.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">7</text>
+<rect x="800" y="1408" width="80" height="38" rx="6" fill="#e9edf2"/>
+<text x="840.0" y="1434.0" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#7b8798" text-anchor="middle" xml:space="preserve">9</text>
+<text x="62" y="1501" font-family="Arial, sans-serif" font-size="19" font-weight="400" fill="#52627a" text-anchor="start" xml:space="preserve">Меньшую часть сортируем рекурсивно, большую продолжаем циклом.</text>
+<rect x="40" y="1561" width="920" height="60" rx="12" fill="#e7f5ef"/>
+<text x="62" y="1601" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#11654f" text-anchor="start" xml:space="preserve">Результат обоих методов: [1, 2, 2, 4, 5, 6, 7, 9]</text>
+</svg>
