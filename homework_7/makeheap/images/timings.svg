@@ -1,0 +1,110 @@
+<svg width="1000" height="615" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1000 615" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" role="img" aria-labelledby="title">
+	<title id="title">Построение minheap: время работы</title>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1000" height="615"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-615)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1000" height="615" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="40" y="561" style="font-family: Arial; font-size: 30px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,1122) scale(1,-1)" font-weight="700">Построение minheap: время работы</text>
+			<text x="40" y="525" style="font-family: Arial; font-size: 20px;fill: rgb(32%,38%,47%); stroke:none;" transform="translate(0,1050) scale(1,-1)">20 000 элементов · медиана пяти замеров</text>
+			<rect x="286" y="489" width="21" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,30%,84%); fill-rule: evenodd;"/>
+			<text x="316" y="490" style="font-family: Arial; font-size: 18px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,980) scale(1,-1)">makeheap_n_log_n</text>
+			<rect x="510" y="489" width="21" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,30%); fill-rule: evenodd;"/>
+			<text x="540" y="490" style="font-family: Arial; font-size: 18px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,980) scale(1,-1)">makeheap</text>
+			<g transform="">
+				<path d="M 286,95 L 286,460 Z" style="stroke: rgb(89%,91%,94%); stroke-linecap: butt; stroke-width: 0.6;"/>
+				<path d="M 443.5,95 L 443.5,460 Z" style="stroke: rgb(89%,91%,94%); stroke-linecap: butt; stroke-width: 0.6;"/>
+				<path d="M 601,95 L 601,460 Z" style="stroke: rgb(89%,91%,94%); stroke-linecap: butt; stroke-width: 0.6;"/>
+				<path d="M 758.5,95 L 758.5,460 Z" style="stroke: rgb(89%,91%,94%); stroke-linecap: butt; stroke-width: 0.6;"/>
+				<path d="M 916,95 L 916,460 Z" style="stroke: rgb(89%,91%,94%); stroke-linecap: butt; stroke-width: 0.6;"/>
+				<g transform="">
+					<rect x="286.0" y="115.03048780487805" width="41.52750000000003" height="22.256097560975604" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,30%,84%); fill-rule: evenodd;"/>
+					<rect x="286.0" y="206.28048780487805" width="524.475" height="22.256097560975604" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,30%,84%); fill-rule: evenodd;"/>
+					<rect x="286.0" y="297.530487804878" width="44.25749999999999" height="22.256097560975604" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,30%,84%); fill-rule: evenodd;"/>
+					<rect x="286.0" y="388.780487804878" width="127.41750000000002" height="22.256097560975604" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(11%,30%,84%); fill-rule: evenodd;"/>
+					<rect x="286.0" y="143.96341463414635" width="40.6875" height="22.256097560975604" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,30%); fill-rule: evenodd;"/>
+					<rect x="286.0" y="235.21341463414635" width="103.005" height="22.256097560975633" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,30%); fill-rule: evenodd;"/>
+					<rect x="286.0" y="326.4634146341464" width="43.10250000000002" height="22.256097560975604" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,30%); fill-rule: evenodd;"/>
+					<rect x="286.0" y="417.7134146341464" width="116.34000000000003" height="22.256097560975604" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(7%,38%,30%); fill-rule: evenodd;"/>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,333.5275,126.158537)">
+							<text x="0" y="-6.0" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,-12) scale(1,-1)">0.791</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,816.475,217.408537)">
+							<text x="0" y="-6.0" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,-12) scale(1,-1)">9.990</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,336.2575,308.658537)">
+							<text x="0" y="-6.0" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,-12) scale(1,-1)">0.843</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,419.4175,399.908537)">
+							<text x="0" y="-6.0" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,-12) scale(1,-1)">2.427</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,332.6875,155.091463)">
+							<text x="0" y="-6.0" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,-12) scale(1,-1)">0.775</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,395.005,246.341463)">
+							<text x="0" y="-6.0" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,-12) scale(1,-1)">1.962</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,335.1025,337.591463)">
+							<text x="0" y="-6.0" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,-12) scale(1,-1)">0.821</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,408.34,428.841463)">
+							<text x="0" y="-6.0" style="font-family: Arial; font-size: 15px;fill: rgb(9%,16%,30%); stroke:none;" transform="translate(0,-12) scale(1,-1)">2.216</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 286,95 L 286,460 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform=""/>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,278,140.625)">
+							<text x="-197.63330078125" y="-6.800000000000001" style="font-family: Arial; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-13) scale(1,-1)">Все значения одинаковы</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,278,231.875)">
+							<text x="-106.97216796875001" y="-6.800000000000001" style="font-family: Arial; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-13) scale(1,-1)">По убыванию</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,278,323.125)">
+							<text x="-128.9609375" y="-6.800000000000001" style="font-family: Arial; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-13) scale(1,-1)">По возрастанию</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,278,414.375)">
+							<text x="-199.35156250000003" y="-6.800000000000001" style="font-family: Arial; font-size: 17px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-13) scale(1,-1)">Случайная перестановка</text>
+						</g>
+					</g>
+				</g>
+				<g transform="">
+					<g transform="">
+						<path d="M 286,95 L 916,95 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<path d="M 286,95 L 286,90 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 443.5,95 L 443.5,90 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 601,95 L 601,90 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 758.5,95 L 758.5,90 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+						<path d="M 916,95 L 916,90 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+					</g>
+					<g transform="">
+						<g transform=" matrix(1,0,0,1,286,90)">
+							<text x="-4.44921875" y="-16.0" style="font-family: Arial; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">0</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,443.5,90)">
+							<text x="-4.44921875" y="-16.0" style="font-family: Arial; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">3</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,601,90)">
+							<text x="-4.44921875" y="-16.0" style="font-family: Arial; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">6</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,758.5,90)">
+							<text x="-4.44921875" y="-16.0" style="font-family: Arial; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">9</text>
+						</g>
+						<g transform=" matrix(1,0,0,1,916,90)">
+							<text x="-8.8984375" y="-16.0" style="font-family: Arial; font-size: 16px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,-32) scale(1,-1)">12</text>
+						</g>
+					</g>
+				</g>
+			</g>
+			<text x="553.4853515625" y="39" style="font-family: Arial; font-size: 20px;fill: rgb(32%,38%,47%); stroke:none;" transform="translate(0,78) scale(1,-1)">Время, мс</text>
+		</g>
+	</g>
+</svg>

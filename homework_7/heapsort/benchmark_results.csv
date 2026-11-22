@@ -1,0 +1,5 @@
+case,n,repeats,heapsort_ms,sorted_ms,mergesort_ms
+random,20000,5,19.198,1.271,16.097
+ascending,20000,5,18.792,0.058,12.974
+descending,20000,5,17.583,0.065,13.109
+few_unique,20000,5,16.014,0.650,14.574

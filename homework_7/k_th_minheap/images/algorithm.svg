@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="690" viewBox="0 0 1000 690" role="img" aria-labelledby="title desc">
+<title id="title">K-th minheap: четыре наибольших числа</title>
+<desc id="desc">Обе кучи после построения из первых четырёх чисел, замен корня и пропуска последнего числа. Ответ 4.</desc>
+<g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="690" rx="0" fill="#ffffff"/>
+<text x="40" y="56" font-size="30" font-weight="700" fill="#172b4d" text-anchor="start">K-th minheap: четыре наибольших числа</text>
+<text x="40" y="90" font-size="20" font-weight="400" fill="#52627a" text-anchor="start">nums = [3, 2, 3, 1, 2, 4, 5, 5, 6, 2] · k = 4</text>
+<rect x="40" y="116" width="920" height="476" rx="10" fill="#f4f7fb"/>
+<text x="62" y="152" font-size="19" font-weight="400" fill="#52627a" text-anchor="start">Зелёным отмечен корень кучи.</text>
+<text x="62" y="190" font-size="21" font-weight="700" fill="#172b4d" text-anchor="start">Шаг</text>
+<text x="350" y="190" font-size="21" font-weight="700" fill="#172b4d" text-anchor="start">Своя куча</text>
+<text x="649" y="190" font-size="21" font-weight="700" fill="#172b4d" text-anchor="start">Куча из heapq</text>
+<text x="62" y="233" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">Строим из первых 4</text>
+<rect x="350" y="207" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="373.0" y="234" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">1</text>
+<rect x="406" y="207" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="429.0" y="234" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="462" y="207" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="485.0" y="234" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="518" y="207" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="541.0" y="234" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="649" y="207" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="672.0" y="234" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">1</text>
+<rect x="705" y="207" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="728.0" y="234" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="761" y="207" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="784.0" y="234" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="817" y="207" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="840.0" y="234" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<text x="62" y="288" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">2 &gt; 1, замена</text>
+<rect x="350" y="262" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="373.0" y="289" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">2</text>
+<rect x="406" y="262" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="429.0" y="289" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="462" y="262" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="485.0" y="289" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="518" y="262" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="541.0" y="289" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="649" y="262" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="672.0" y="289" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">2</text>
+<rect x="705" y="262" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="728.0" y="289" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="761" y="262" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="784.0" y="289" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="817" y="262" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="840.0" y="289" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<text x="62" y="343" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">4 &gt; 2, замена</text>
+<rect x="350" y="317" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="373.0" y="344" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">2</text>
+<rect x="406" y="317" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="429.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="462" y="317" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="485.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="518" y="317" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="541.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="649" y="317" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="672.0" y="344" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">2</text>
+<rect x="705" y="317" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="728.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="761" y="317" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="784.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="817" y="317" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="840.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<text x="62" y="398" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">5 &gt; 2, замена</text>
+<rect x="350" y="372" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="373.0" y="399" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">3</text>
+<rect x="406" y="372" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="429.0" y="399" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="462" y="372" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="485.0" y="399" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="518" y="372" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="541.0" y="399" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="649" y="372" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="672.0" y="399" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">3</text>
+<rect x="705" y="372" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="728.0" y="399" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">3</text>
+<rect x="761" y="372" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="784.0" y="399" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="817" y="372" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="840.0" y="399" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<text x="62" y="453" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">5 &gt; 3, замена</text>
+<rect x="350" y="427" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="373.0" y="454" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">3</text>
+<rect x="406" y="427" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="429.0" y="454" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="462" y="427" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="485.0" y="454" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="518" y="427" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="541.0" y="454" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="649" y="427" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="672.0" y="454" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">3</text>
+<rect x="705" y="427" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="728.0" y="454" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="761" y="427" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="784.0" y="454" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="817" y="427" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="840.0" y="454" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<text x="62" y="508" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">6 &gt; 3, замена</text>
+<rect x="350" y="482" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="373.0" y="509" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">4</text>
+<rect x="406" y="482" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="429.0" y="509" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="462" y="482" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="485.0" y="509" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="518" y="482" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="541.0" y="509" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">6</text>
+<rect x="649" y="482" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="672.0" y="509" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">4</text>
+<rect x="705" y="482" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="728.0" y="509" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="761" y="482" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="784.0" y="509" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="817" y="482" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="840.0" y="509" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">6</text>
+<text x="62" y="563" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">2 ≤ 4, пропуск</text>
+<rect x="350" y="537" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="373.0" y="564" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">4</text>
+<rect x="406" y="537" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="429.0" y="564" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="462" y="537" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="485.0" y="564" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="518" y="537" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="541.0" y="564" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">6</text>
+<rect x="649" y="537" width="46" height="39" rx="6" fill="#e4f3ee"/>
+<text x="672.0" y="564" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">4</text>
+<rect x="705" y="537" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="728.0" y="564" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="761" y="537" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="784.0" y="564" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">5</text>
+<rect x="817" y="537" width="46" height="39" rx="6" fill="#edf4ff"/>
+<text x="840.0" y="564" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">6</text>
+<rect x="40" y="611" width="920" height="52" rx="10" fill="#e4f3ee"/>
+<text x="62" y="645" font-size="24" font-weight="700" fill="#12634f" text-anchor="start">Ответ: 4</text>
+</g>
+</svg>

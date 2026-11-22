@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="828" viewBox="0 0 1000 828" role="img" aria-labelledby="title desc">
+<title id="title">Heapsort: от кучи к сортировке</title>
+<desc id="desc">Три спуска при построении maxheap и пять переносов максимума в отсортированный хвост.</desc>
+<g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="828" rx="0" fill="#ffffff"/>
+<text x="40" y="56" font-size="30" font-weight="700" fill="#172b4d" text-anchor="start">Heapsort: от кучи к сортировке</text>
+<text x="40" y="90" font-size="20" font-weight="400" fill="#52627a" text-anchor="start">arr = [4, 1, 7, 2, 7, −1]</text>
+<rect x="40" y="116" width="920" height="270" rx="10" fill="#f4f7fb"/>
+<text x="62" y="152" font-size="24" font-weight="700" fill="#172b4d" text-anchor="start">1. Строим maxheap снизу вверх</text>
+<text x="62" y="199" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">Исходный массив</text>
+<rect x="328" y="173" width="64" height="39" rx="6" fill="#ebeff5"/>
+<text x="360.0" y="200" font-size="22" font-weight="700" fill="#52627a" text-anchor="middle">4</text>
+<rect x="408" y="173" width="64" height="39" rx="6" fill="#ebeff5"/>
+<text x="440.0" y="200" font-size="22" font-weight="700" fill="#52627a" text-anchor="middle">1</text>
+<rect x="488" y="173" width="64" height="39" rx="6" fill="#ebeff5"/>
+<text x="520.0" y="200" font-size="22" font-weight="700" fill="#52627a" text-anchor="middle">7</text>
+<rect x="568" y="173" width="64" height="39" rx="6" fill="#ebeff5"/>
+<text x="600.0" y="200" font-size="22" font-weight="700" fill="#52627a" text-anchor="middle">2</text>
+<rect x="648" y="173" width="64" height="39" rx="6" fill="#ebeff5"/>
+<text x="680.0" y="200" font-size="22" font-weight="700" fill="#52627a" text-anchor="middle">7</text>
+<rect x="728" y="173" width="64" height="39" rx="6" fill="#ebeff5"/>
+<text x="760.0" y="200" font-size="22" font-weight="700" fill="#52627a" text-anchor="middle">−1</text>
+<text x="62" y="247" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">После спуска с индекса 2</text>
+<rect x="328" y="221" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="360.0" y="248" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="408" y="221" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="440.0" y="248" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">1</text>
+<rect x="488" y="221" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="520.0" y="248" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">7</text>
+<rect x="568" y="221" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="600.0" y="248" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="648" y="221" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="680.0" y="248" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">7</text>
+<rect x="728" y="221" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="760.0" y="248" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">−1</text>
+<text x="62" y="295" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">После спуска с индекса 1</text>
+<rect x="328" y="269" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="360.0" y="296" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="408" y="269" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="440.0" y="296" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">7</text>
+<rect x="488" y="269" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="520.0" y="296" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">7</text>
+<rect x="568" y="269" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="600.0" y="296" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="648" y="269" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="680.0" y="296" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">1</text>
+<rect x="728" y="269" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="760.0" y="296" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">−1</text>
+<text x="62" y="343" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">После спуска с индекса 0</text>
+<rect x="328" y="317" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="360.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">7</text>
+<rect x="408" y="317" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="440.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="488" y="317" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="520.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">7</text>
+<rect x="568" y="317" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="600.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="648" y="317" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="680.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">1</text>
+<rect x="728" y="317" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="760.0" y="344" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">−1</text>
+<rect x="40" y="405" width="920" height="391" rx="10" fill="#f4f7fb"/>
+<text x="62" y="441" font-size="24" font-weight="700" fill="#172b4d" text-anchor="start">2. Переносим максимум в конец кучи</text>
+<text x="62" y="469" font-size="19" font-weight="400" fill="#52627a" text-anchor="start">Синий – куча после спуска, зелёный – отсортированный хвост.</text>
+<text x="62" y="511" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">Перенесли 7</text>
+<rect x="328" y="485" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="360.0" y="512" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">7</text>
+<rect x="408" y="485" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="440.0" y="512" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="488" y="485" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="520.0" y="512" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">−1</text>
+<rect x="568" y="485" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="600.0" y="512" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="648" y="485" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="680.0" y="512" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">1</text>
+<rect x="728" y="485" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="760.0" y="512" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+<text x="62" y="558" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">Перенесли 7</text>
+<rect x="328" y="532" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="360.0" y="559" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="408" y="532" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="440.0" y="559" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="488" y="532" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="520.0" y="559" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">−1</text>
+<rect x="568" y="532" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="600.0" y="559" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">1</text>
+<rect x="648" y="532" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="680.0" y="559" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+<rect x="728" y="532" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="760.0" y="559" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+<text x="62" y="605" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">Перенесли 4</text>
+<rect x="328" y="579" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="360.0" y="606" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="408" y="579" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="440.0" y="606" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">1</text>
+<rect x="488" y="579" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="520.0" y="606" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">−1</text>
+<rect x="568" y="579" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="600.0" y="606" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">4</text>
+<rect x="648" y="579" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="680.0" y="606" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+<rect x="728" y="579" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="760.0" y="606" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+<text x="62" y="652" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">Перенесли 2</text>
+<rect x="328" y="626" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="360.0" y="653" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">1</text>
+<rect x="408" y="626" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="440.0" y="653" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">−1</text>
+<rect x="488" y="626" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="520.0" y="653" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">2</text>
+<rect x="568" y="626" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="600.0" y="653" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">4</text>
+<rect x="648" y="626" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="680.0" y="653" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+<rect x="728" y="626" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="760.0" y="653" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+<text x="62" y="699" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">Перенесли 1</text>
+<rect x="328" y="673" width="64" height="39" rx="6" fill="#edf4ff"/>
+<text x="360.0" y="700" font-size="22" font-weight="700" fill="#1d4ed8" text-anchor="middle">−1</text>
+<rect x="408" y="673" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="440.0" y="700" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">1</text>
+<rect x="488" y="673" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="520.0" y="700" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">2</text>
+<rect x="568" y="673" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="600.0" y="700" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">4</text>
+<rect x="648" y="673" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="680.0" y="700" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+<rect x="728" y="673" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="760.0" y="700" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+<text x="62" y="746" font-size="19" font-weight="400" fill="#172b4d" text-anchor="start">Результат</text>
+<rect x="328" y="720" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="360.0" y="747" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">−1</text>
+<rect x="408" y="720" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="440.0" y="747" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">1</text>
+<rect x="488" y="720" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="520.0" y="747" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">2</text>
+<rect x="568" y="720" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="600.0" y="747" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">4</text>
+<rect x="648" y="720" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="680.0" y="747" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+<rect x="728" y="720" width="64" height="39" rx="6" fill="#e4f3ee"/>
+<text x="760.0" y="747" font-size="22" font-weight="700" fill="#12634f" text-anchor="middle">7</text>
+</g>
+</svg>

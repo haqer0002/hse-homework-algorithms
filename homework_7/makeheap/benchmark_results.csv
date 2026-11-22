@@ -1,0 +1,5 @@
+case,n,repeats,makeheap_n_log_n_ms,makeheap_ms
+random,20000,5,2.427,2.216
+ascending,20000,5,0.843,0.821
+descending,20000,5,9.990,1.962
+all_equal,20000,5,0.791,0.775
