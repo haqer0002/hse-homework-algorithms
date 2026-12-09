@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1226" viewBox="0 0 1000 1226" role="img" aria-labelledby="title desc">
+<title id="title">Поиск цикла и топологический порядок</title>
+<desc id="desc">DFS завершает вершины в порядке F, D, B, C, A, E. Разворачиваем список. Если добавить F → B, из стека A, B, D, F получаем цикл B, D, F, B.</desc>
+<defs>
+<marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#64748b"/></marker>
+<marker id="red-arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#a32936"/></marker>
+</defs>
+<rect width="1000" height="1226" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="59" font-size="34" font-weight="700" fill="#172b4d" text-anchor="start">Поиск цикла и топологический порядок</text>
+<rect x="40" y="94" width="920" height="244" rx="12" fill="#f7f9fc"/>
+<line x1="148.47" y1="214.00" x2="294.62" y2="182.84" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="148.02" y1="225.78" x2="295.14" y2="269.09" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="345.53" y1="181.75" x2="502.55" y2="213.46" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="345.12" y1="270.55" x2="503.03" y2="226.52" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="554.00" y1="219.00" x2="765.00" y2="219.00" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<line x1="148.92" y1="291.06" x2="294.09" y2="279.27" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<path d="M 793 192 V 133 H 322 V 149" fill="none" stroke="#a32936" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#red-arrow)"/>
+<text x="551" y="121" font-size="17" font-weight="700" fill="#a32936" text-anchor="middle">F → B добавляем во втором примере</text>
+<circle cx="125" cy="219" r="24" fill="#edf4ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="125" y="227" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<circle cx="322" cy="177" r="24" fill="#edf4ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="322" y="185" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">B</text>
+<circle cx="322" cy="277" r="24" fill="#edf4ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="322" y="285" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">C</text>
+<circle cx="530" cy="219" r="24" fill="#edf4ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="530" y="227" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">D</text>
+<circle cx="125" cy="293" r="24" fill="#edf4ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="125" y="301" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">E</text>
+<circle cx="793" cy="219" r="24" fill="#edf4ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="793" y="227" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">F</text>
+<text x="40" y="377" font-size="25" font-weight="700" fill="#172b4d" text-anchor="start">Исходный граф</text>
+<rect x="40" y="396" width="310" height="37" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="421.5" font-size="18" font-weight="700" fill="#52627a" text-anchor="start">Действие</text>
+<rect x="350" y="396" width="290" height="37" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="421.5" font-size="18" font-weight="700" fill="#52627a" text-anchor="middle">Стек</text>
+<rect x="640" y="396" width="320" height="37" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="421.5" font-size="18" font-weight="700" fill="#52627a" text-anchor="middle">Порядок завершения</text>
+<rect x="40" y="433" width="310" height="37" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="458.5" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="start">Начинаем с A</text>
+<rect x="350" y="433" width="290" height="37" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="458.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A]</text>
+<rect x="640" y="433" width="320" height="37" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="458.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="40" y="470" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="495.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Переходим в B</text>
+<rect x="350" y="470" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="495.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A, B]</text>
+<rect x="640" y="470" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="495.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="40" y="507" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="532.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Переходим в D</text>
+<rect x="350" y="507" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="532.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A, B, D]</text>
+<rect x="640" y="507" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="532.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="40" y="544" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="569.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Переходим в F</text>
+<rect x="350" y="544" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="569.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A, B, D, F]</text>
+<rect x="640" y="544" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="569.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="40" y="581" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="606.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Завершаем F</text>
+<rect x="350" y="581" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="606.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A, B, D]</text>
+<rect x="640" y="581" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="606.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F]</text>
+<rect x="40" y="618" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="643.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Завершаем D</text>
+<rect x="350" y="618" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="643.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A, B]</text>
+<rect x="640" y="618" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="643.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F, D]</text>
+<rect x="40" y="655" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="680.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Завершаем B</text>
+<rect x="350" y="655" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="680.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A]</text>
+<rect x="640" y="655" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="680.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F, D, B]</text>
+<rect x="40" y="692" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="717.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Переходим в C</text>
+<rect x="350" y="692" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="717.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A, C]</text>
+<rect x="640" y="692" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="717.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F, D, B]</text>
+<rect x="40" y="729" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="754.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">C → D, D завершена</text>
+<rect x="350" y="729" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="754.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A, C]</text>
+<rect x="640" y="729" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="754.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F, D, B]</text>
+<rect x="40" y="766" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="791.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Завершаем C</text>
+<rect x="350" y="766" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="791.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A]</text>
+<rect x="640" y="766" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="791.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F, D, B, C]</text>
+<rect x="40" y="803" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="828.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Завершаем A</text>
+<rect x="350" y="803" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="828.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="640" y="803" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="828.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F, D, B, C, A]</text>
+<rect x="40" y="840" width="310" height="37" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="865.5" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="start">Начинаем с E</text>
+<rect x="350" y="840" width="290" height="37" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="865.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[E]</text>
+<rect x="640" y="840" width="320" height="37" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="865.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F, D, B, C, A]</text>
+<rect x="40" y="877" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="902.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">E → C, C завершена</text>
+<rect x="350" y="877" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="902.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[E]</text>
+<rect x="640" y="877" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="902.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F, D, B, C, A]</text>
+<rect x="40" y="914" width="310" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="939.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Завершаем E</text>
+<rect x="350" y="914" width="290" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="495" y="939.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="640" y="914" width="320" height="37" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="800" y="939.5" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F, D, B, C, A, E]</text>
+<rect x="40" y="971" width="920" height="59" rx="10" fill="#e7f5ef"/>
+<text x="60" y="1009" font-size="22" font-weight="700" fill="#11654f" text-anchor="start">Топологический порядок  [E, A, C, B, D, F]</text>
+<rect x="40" y="1052" width="920" height="135" rx="10" fill="#fdebed"/>
+<text x="60" y="1087" font-size="22" font-weight="700" fill="#a32936" text-anchor="start">С дополнительным ребром F → B</text>
+<text x="60" y="1123" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">B в стеке [A, B, D, F]. Берём путь от B до F и замыкаем его.</text>
+<text x="60" y="1158" font-size="22" font-weight="700" fill="#a32936" text-anchor="start">Цикл  B → D → F → B</text>
+</g>
+</svg>

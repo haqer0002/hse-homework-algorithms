@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="913" viewBox="0 0 1000 913" role="img" aria-labelledby="title desc">
+<title id="title">Компоненты связности</title>
+<desc id="desc">Из A обход находит A, B, C, D. Следующие обходы находят E, F и отдельную вершину G. В таблице показаны все состояния очереди.</desc>
+<defs>
+<marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#64748b"/></marker>
+<marker id="red-arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#a32936"/></marker>
+</defs>
+<rect width="1000" height="913" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="59" font-size="34" font-weight="700" fill="#172b4d" text-anchor="start">Компоненты связности</text>
+<rect x="40" y="94" width="494" height="218" rx="12" fill="#edf4ff"/>
+<rect x="550" y="94" width="252" height="218" rx="12" fill="#e7f5ef"/>
+<rect x="818" y="94" width="142" height="218" rx="12" fill="#fff4df"/>
+<line x1="141.45" y1="195.51" x2="252.55" y2="153.49" stroke="#1d4ed8" stroke-width="2.6"/>
+<line x1="141.45" y1="212.49" x2="252.55" y2="254.51" stroke="#1d4ed8" stroke-width="2.6"/>
+<line x1="297.82" y1="152.44" x2="433.18" y2="196.56" stroke="#1d4ed8" stroke-width="2.6"/>
+<line x1="297.82" y1="255.56" x2="433.18" y2="211.44" stroke="#1d4ed8" stroke-width="2.6"/>
+<line x1="634.00" y1="204.00" x2="718.00" y2="204.00" stroke="#11654f" stroke-width="2.6"/>
+<circle cx="119" cy="204" r="24" fill="white" stroke="#1d4ed8" stroke-width="2"/>
+<text x="119" y="212" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<circle cx="275" cy="145" r="24" fill="white" stroke="#1d4ed8" stroke-width="2"/>
+<text x="275" y="153" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">B</text>
+<circle cx="275" cy="263" r="24" fill="white" stroke="#1d4ed8" stroke-width="2"/>
+<text x="275" y="271" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">C</text>
+<circle cx="456" cy="204" r="24" fill="white" stroke="#1d4ed8" stroke-width="2"/>
+<text x="456" y="212" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">D</text>
+<circle cx="610" cy="204" r="24" fill="white" stroke="#11654f" stroke-width="2"/>
+<text x="610" y="212" font-size="24" font-weight="700" fill="#11654f" text-anchor="middle">E</text>
+<circle cx="742" cy="204" r="24" fill="white" stroke="#11654f" stroke-width="2"/>
+<text x="742" y="212" font-size="24" font-weight="700" fill="#11654f" text-anchor="middle">F</text>
+<circle cx="889" cy="204" r="24" fill="white" stroke="#884b14" stroke-width="2"/>
+<text x="889" y="212" font-size="24" font-weight="700" fill="#884b14" text-anchor="middle">G</text>
+<text x="40" y="350" font-size="25" font-weight="700" fill="#172b4d" text-anchor="start">Обход в ширину</text>
+<rect x="40" y="369" width="282" height="38" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="395" font-size="18" font-weight="700" fill="#52627a" text-anchor="start">Действие</text>
+<rect x="322" y="369" width="278" height="38" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="395" font-size="18" font-weight="700" fill="#52627a" text-anchor="middle">Очередь</text>
+<rect x="600" y="369" width="360" height="38" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="395" font-size="18" font-weight="700" fill="#52627a" text-anchor="middle">Текущая компонента</text>
+<rect x="40" y="407" width="282" height="38" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="433" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="start">Начинаем с A</text>
+<rect x="322" y="407" width="278" height="38" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="433" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A]</text>
+<rect x="600" y="407" width="360" height="38" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="433" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="40" y="445" width="282" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="471" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Берём A</text>
+<rect x="322" y="445" width="278" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="471" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[B, C]</text>
+<rect x="600" y="445" width="360" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="471" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A]</text>
+<rect x="40" y="483" width="282" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="509" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Берём B</text>
+<rect x="322" y="483" width="278" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="509" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[C, D]</text>
+<rect x="600" y="483" width="360" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="509" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A, B]</text>
+<rect x="40" y="521" width="282" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="547" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Берём C</text>
+<rect x="322" y="521" width="278" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="547" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[D]</text>
+<rect x="600" y="521" width="360" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="547" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A, B, C]</text>
+<rect x="40" y="559" width="282" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="585" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Берём D</text>
+<rect x="322" y="559" width="278" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="585" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="600" y="559" width="360" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="585" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A, B, C, D]</text>
+<rect x="40" y="597" width="282" height="38" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="623" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="start">Начинаем с E</text>
+<rect x="322" y="597" width="278" height="38" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="623" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[E]</text>
+<rect x="600" y="597" width="360" height="38" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="623" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="40" y="635" width="282" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="661" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Берём E</text>
+<rect x="322" y="635" width="278" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="661" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[F]</text>
+<rect x="600" y="635" width="360" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="661" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[E]</text>
+<rect x="40" y="673" width="282" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="699" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Берём F</text>
+<rect x="322" y="673" width="278" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="699" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="600" y="673" width="360" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="699" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[E, F]</text>
+<rect x="40" y="711" width="282" height="38" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="737" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="start">Начинаем с G</text>
+<rect x="322" y="711" width="278" height="38" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="737" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[G]</text>
+<rect x="600" y="711" width="360" height="38" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="737" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="40" y="749" width="282" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="775" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Берём G</text>
+<rect x="322" y="749" width="278" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="461" y="775" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="600" y="749" width="360" height="38" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="780" y="775" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[G]</text>
+<rect x="40" y="808" width="920" height="63" rx="10" fill="#e7f5ef"/>
+<text x="60" y="848" font-size="23" font-weight="700" fill="#11654f" text-anchor="start">Компоненты  [[A, B, C, D], [E, F], [G]]</text>
+</g>
+</svg>

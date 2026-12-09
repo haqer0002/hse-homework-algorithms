@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="819" viewBox="0 0 1000 819" role="img" aria-labelledby="title desc">
+<title id="title">Кратчайшие расстояния из A</title>
+<desc id="desc">Dijkstra извлекает A, C, B и D. Записи B с расстоянием 8 и D с расстоянием 10 устаревают. Вершина E недостижима.</desc>
+<defs>
+<marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#64748b"/></marker>
+<marker id="red-arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 Z" fill="#a32936"/></marker>
+</defs>
+<rect width="1000" height="819" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="40" y="59" font-size="34" font-weight="700" fill="#172b4d" text-anchor="start">Кратчайшие расстояния из A</text>
+<rect x="40" y="94" width="920" height="222" rx="12" fill="#f7f9fc"/>
+<line x1="158.30" y1="199.24" x2="362.82" y2="148.72" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="241" y="147" width="24" height="23" rx="5" fill="#f7f9fc"/>
+<text x="253" y="165" font-size="19" font-weight="700" fill="#172b4d" text-anchor="middle">8</text>
+<line x1="158.38" y1="210.41" x2="362.72" y2="257.69" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="241" y="238" width="24" height="23" rx="5" fill="#f7f9fc"/>
+<text x="253" y="256" font-size="19" font-weight="700" fill="#172b4d" text-anchor="middle">2</text>
+<line x1="413.35" y1="147.55" x2="627.76" y2="198.52" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="504" y="147" width="24" height="23" rx="5" fill="#f7f9fc"/>
+<text x="516" y="165" font-size="19" font-weight="700" fill="#172b4d" text-anchor="middle">3</text>
+<line x1="390.00" y1="240.00" x2="390.00" y2="170.00" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="402" y="191" width="24" height="23" rx="5" fill="#f7f9fc"/>
+<text x="414" y="209" font-size="19" font-weight="700" fill="#172b4d" text-anchor="middle">2</text>
+<line x1="413.43" y1="258.78" x2="627.67" y2="211.08" stroke="#64748b" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="518" y="238" width="24" height="23" rx="5" fill="#f7f9fc"/>
+<text x="530" y="256" font-size="19" font-weight="700" fill="#172b4d" text-anchor="middle">8</text>
+<circle cx="135" cy="205" r="24" fill="#edf4ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="135" y="213" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<circle cx="390" cy="142" r="24" fill="#edf4ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="390" y="150" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">B</text>
+<circle cx="390" cy="264" r="24" fill="#edf4ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="390" y="272" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">C</text>
+<circle cx="655" cy="205" r="24" fill="#edf4ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="655" y="213" font-size="24" font-weight="700" fill="#1d4ed8" text-anchor="middle">D</text>
+<circle cx="859" cy="205" r="24" fill="white" stroke="#52627a" stroke-width="2"/>
+<text x="859" y="213" font-size="24" font-weight="700" fill="#52627a" text-anchor="middle">E</text>
+<text x="859" y="251" font-size="17" font-weight="400" fill="#52627a" text-anchor="middle">нет пути из A</text>
+<text x="40" y="353" font-size="25" font-weight="700" fill="#172b4d" text-anchor="start">Расстояния после каждого извлечения</text>
+<rect x="40" y="374" width="222" height="42" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="402" font-size="18" font-weight="700" fill="#52627a" text-anchor="start">Действие</text>
+<rect x="262" y="374" width="323" height="42" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="423.5" y="402" font-size="18" font-weight="700" fill="#52627a" text-anchor="middle">Куча в порядке извлечения</text>
+<rect x="585" y="374" width="75" height="42" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="622.5" y="402" font-size="18" font-weight="700" fill="#52627a" text-anchor="middle">A</text>
+<rect x="660" y="374" width="75" height="42" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="697.5" y="402" font-size="18" font-weight="700" fill="#52627a" text-anchor="middle">B</text>
+<rect x="735" y="374" width="75" height="42" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="772.5" y="402" font-size="18" font-weight="700" fill="#52627a" text-anchor="middle">C</text>
+<rect x="810" y="374" width="75" height="42" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="847.5" y="402" font-size="18" font-weight="700" fill="#52627a" text-anchor="middle">D</text>
+<rect x="885" y="374" width="75" height="42" rx="0" fill="#e9eff7" stroke="#d5dfe9" stroke-width="1"/>
+<text x="922.5" y="402" font-size="18" font-weight="700" fill="#52627a" text-anchor="middle">E</text>
+<rect x="40" y="416" width="222" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="444" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Старт из A</text>
+<rect x="262" y="416" width="323" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="423.5" y="444" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[A:0]</text>
+<rect x="585" y="416" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="622.5" y="444" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle">0</text>
+<rect x="660" y="416" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="697.5" y="444" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="735" y="416" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="772.5" y="444" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="810" y="416" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="847.5" y="444" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="885" y="416" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="922.5" y="444" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="40" y="458" width="222" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="486" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Извлекаем A (0)</text>
+<rect x="262" y="458" width="323" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="423.5" y="486" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[C:2, B:8]</text>
+<rect x="585" y="458" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="622.5" y="486" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">0</text>
+<rect x="660" y="458" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="697.5" y="486" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle">8</text>
+<rect x="735" y="458" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="772.5" y="486" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle">2</text>
+<rect x="810" y="458" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="847.5" y="486" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="885" y="458" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="922.5" y="486" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="40" y="500" width="222" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="528" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Извлекаем C (2)</text>
+<rect x="262" y="500" width="323" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="423.5" y="528" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[B:4, B:8, D:10]</text>
+<rect x="585" y="500" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="622.5" y="528" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">0</text>
+<rect x="660" y="500" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="697.5" y="528" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle">4</text>
+<rect x="735" y="500" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="772.5" y="528" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">2</text>
+<rect x="810" y="500" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="847.5" y="528" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle">10</text>
+<rect x="885" y="500" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="922.5" y="528" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="40" y="542" width="222" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="570" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Извлекаем B (4)</text>
+<rect x="262" y="542" width="323" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="423.5" y="570" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[D:7, B:8, D:10]</text>
+<rect x="585" y="542" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="622.5" y="570" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">0</text>
+<rect x="660" y="542" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="697.5" y="570" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">4</text>
+<rect x="735" y="542" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="772.5" y="570" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">2</text>
+<rect x="810" y="542" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="847.5" y="570" font-size="20" font-weight="700" fill="#1d4ed8" text-anchor="middle">7</text>
+<rect x="885" y="542" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="922.5" y="570" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="40" y="584" width="222" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="612" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Извлекаем D (7)</text>
+<rect x="262" y="584" width="323" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="423.5" y="612" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[B:8, D:10]</text>
+<rect x="585" y="584" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="622.5" y="612" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">0</text>
+<rect x="660" y="584" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="697.5" y="612" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">4</text>
+<rect x="735" y="584" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="772.5" y="612" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">2</text>
+<rect x="810" y="584" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="847.5" y="612" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">7</text>
+<rect x="885" y="584" width="75" height="42" rx="0" fill="white" stroke="#d5dfe9" stroke-width="1"/>
+<text x="922.5" y="612" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="40" y="626" width="222" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="654" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Пропускаем B (8)</text>
+<rect x="262" y="626" width="323" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="423.5" y="654" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[D:10]</text>
+<rect x="585" y="626" width="75" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="622.5" y="654" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">0</text>
+<rect x="660" y="626" width="75" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="697.5" y="654" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">4</text>
+<rect x="735" y="626" width="75" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="772.5" y="654" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">2</text>
+<rect x="810" y="626" width="75" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="847.5" y="654" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">7</text>
+<rect x="885" y="626" width="75" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="922.5" y="654" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="40" y="668" width="222" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="57" y="696" font-size="20" font-weight="400" fill="#172b4d" text-anchor="start">Пропускаем D (10)</text>
+<rect x="262" y="668" width="323" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="423.5" y="696" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">[]</text>
+<rect x="585" y="668" width="75" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="622.5" y="696" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">0</text>
+<rect x="660" y="668" width="75" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="697.5" y="696" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">4</text>
+<rect x="735" y="668" width="75" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="772.5" y="696" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">2</text>
+<rect x="810" y="668" width="75" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="847.5" y="696" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">7</text>
+<rect x="885" y="668" width="75" height="42" rx="0" fill="#f7f9fc" stroke="#d5dfe9" stroke-width="1"/>
+<text x="922.5" y="696" font-size="20" font-weight="400" fill="#172b4d" text-anchor="middle">∞</text>
+<rect x="40" y="731" width="920" height="57" rx="10" fill="#e7f5ef"/>
+<text x="60" y="768" font-size="23" font-weight="700" fill="#11654f" text-anchor="start">A = 0, B = 4, C = 2, D = 7, E = ∞</text>
+</g>
+</svg>
